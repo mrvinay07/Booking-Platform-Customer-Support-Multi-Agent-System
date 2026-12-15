@@ -1,6 +1,6 @@
 from app.config import settings
 from app.db import init
+from app.services.llm import respond
 
-print(settings.aws_access_key_id)
-
-init()
+output = respond("You are helpful assistent","what is the capital of france?")
+print(output)
